@@ -193,7 +193,11 @@ skill 附的參考文件也在這裡：[docs/scripting-api.zh-TW.md](docs/script
 
 ## 授權
 
-MIT License，見 [LICENSE](LICENSE)。內嵌第三方函式庫的授權聲明見 [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md)。
+Copyright (C) 2026 cks850711
+
+DeckJSON 是自由軟體，採 **GNU General Public License v3.0 或更新版本**（`GPL-3.0-or-later`）授權，見 [LICENSE](LICENSE)。原始碼：<https://github.com/cks850711/DeckJSON>。
+
+內嵌第三方函式庫（MIT、Apache-2.0）的授權聲明見 [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md)。
 
 ## 關於這個專案
 

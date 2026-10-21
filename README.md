@@ -193,7 +193,11 @@ The **DJ App** (see [Install the DJ App](#install-the-dj-app-optional)) avoids a
 
 ## License
 
-MIT License, see [LICENSE](LICENSE). License notices for the bundled third-party libraries are in [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md).
+Copyright (C) 2026 cks850711
+
+DeckJSON is free software, licensed under the **GNU General Public License v3.0 or later** (`GPL-3.0-or-later`); see [LICENSE](LICENSE). Source code: <https://github.com/cks850711/DeckJSON>.
+
+License notices for the bundled third-party libraries (MIT, Apache-2.0) are in [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md).
 
 ## About this project
 
