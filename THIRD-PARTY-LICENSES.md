@@ -1,6 +1,8 @@
 # 第三方套件授權
 
-`deckjson.html` 為單檔封裝成品，內嵌以下第三方函式庫（原始檔位於 `src/vendor/`）。各套件著作權歸原作者所有，授權條款如下列出，依各授權條款要求保留聲明。
+DeckJSON 本身採 GPL-3.0-or-later 授權（見 [LICENSE](LICENSE)）。
+
+`deckjson.html` 為單檔封裝成品，內嵌以下第三方函式庫（原始檔位於 `src/vendor/`）。各套件著作權歸原作者所有，授權條款如下列出，依各授權條款要求保留聲明。以下套件的授權（MIT、Apache-2.0）皆與 GPL-3.0 相容。各套件的版權聲明同時隨原始檔放在 `src/vendor/` 內該套件檔案的開頭，打包後仍留在 `deckjson.html` 裡，單獨取得成品檔也看得到。
 
 ## PptxGenJS
 
@@ -12,7 +14,7 @@
 ## JSZip
 
 - 版本：3.10.1
-- 授權：雙授權 MIT License 或 GPLv3（本專案採 MIT 條款使用）
+- 授權：雙授權 MIT License 或 GPLv3（DeckJSON 選用其 MIT 條款）
 - 版權：Copyright (c) 2009-2016 Stuart Knightley, David Duponchel, Franz Buchinger, António Afonso
 - 專案：https://github.com/Stuk/jszip
 - 附帶套件：JSZip 內部使用 pako（MIT License）：https://github.com/nodeca/pako
@@ -49,6 +51,30 @@
 - 授權：Apache License, Version 2.0
 - 版權：Copyright (c) Apache Software Foundation
 - 專案：https://github.com/apache/echarts
+
+## Apache NOTICE（Apache-2.0 §4(d) 要求隨附的聲明）
+
+Apache ECharts：
+
+```
+Apache ECharts
+Copyright 2017-2026 The Apache Software Foundation
+
+This product includes software developed at
+The Apache Software Foundation (https://www.apache.org/).
+```
+
+Apache POI（OOXML 形狀定義的來源，見上）。依 Apache-2.0 §4(d)，只帶與衍生作品相關部分的歸屬聲明：下列取自 POI 的 NOTICE 開頭的 Apache 軟體基金會署名段；該檔後段列的是 POI 其他部分所含的第三方內容（與 `presetShapeDefinitions.xml` 無關），不在此重複。
+
+```
+Apache POI
+Copyright 2003-2026 The Apache Software Foundation
+
+This product includes software developed at
+The Apache Software Foundation (https://www.apache.org/).
+```
+
+兩份 NOTICE 也放在 `deckjson.html` 內：ECharts 的在 `src/vendor/echarts.min.js` 檔頭，POI 的在 `src/vendor/preset-geom.js` 檔頭。
 
 ---
 

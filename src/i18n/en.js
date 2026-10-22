@@ -16,6 +16,9 @@ Object.assign(I18N_PACKS.en=I18N_PACKS.en||{},{
   /* 介面字串：中文原文 → 英文 */
   ui:{
   "DeckJSON 簡報設計器": "DeckJSON Slide Designer",
+  "作者：cks850711": "Author: cks850711",
+  "授權：GPL-3.0-or-later": "License: GPL-3.0-or-later",
+  "原始碼": "Source code",
   "開新簡報（清空目前內容，需二次確認）": "New deck (clears the current content; asks twice)",
   "開啟 .deck 檔（舊的 .deck.json 也開得起來）": "Open a .deck file (old .deck.json files open too)",
   "存檔（Cmd/Ctrl+S）：寫回目前開啟的檔案": "Save (Cmd/Ctrl+S): write back to the file you opened",

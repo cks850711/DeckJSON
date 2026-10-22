@@ -121,6 +121,10 @@ def main():
         '// 由 tools/build-preset-geom.py 產生，請勿手改。\n'
         '// 資料來源：OOXML presetShapeDefinitions.xml（取自 Apache POI，Apache License 2.0）\n'
         '// 格式說明見該腳本檔頭。\n'
+        '// Apache POI NOTICE（Apache-2.0 §4(d)）：\n'
+        '//   Apache POI\n'
+        '//   Copyright 2003-2026 The Apache Software Foundation\n'
+        '//   This product includes software developed at The Apache Software Foundation (https://www.apache.org/).\n'
         'window.PRESET_GEOM=' + body + ';\n', encoding='utf-8')
     print(f'{len(data)} shapes → {OUT} ({OUT.stat().st_size/1024:.0f} KB)')
 

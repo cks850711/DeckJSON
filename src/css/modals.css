@@ -26,6 +26,11 @@
     border-top:1px solid var(--line);background:var(--bg-sunken)}
   .mfoot .spring{flex:1}
   .mfoot .mnote{margin:0}
+  /* 說明視窗底部的關於列：作者、授權、原始碼連結（GPL §5(d) 要求互動介面顯示的版權與授權聲明） */
+  #helpAbout{display:flex;flex-wrap:wrap;gap:2px 14px;min-width:0}
+  #helpAbout a{color:inherit;text-decoration:underline}
+  #helpAbout a:hover{color:var(--fg)}
+  #btnHelpOk{flex:none;white-space:nowrap}
   /* 關閉鈕：幽靈樣式，與工具列的 .tb 同級，不該長得像一顆實體按鈕。限定 button：KaTeX 的右括號也叫 .mclose，
      不限定的話方程式的右括號會被撐成 26px 的格子（2026-10-10 pmatrix 排歪即此） */
   button.mclose{width:26px;height:26px;flex:none;padding:0;display:grid;place-content:center;
